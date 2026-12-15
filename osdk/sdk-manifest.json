@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-856-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic8569",
+  "ontologySha256": "8b389781c7e3f2bbc06c80aab53f395e38de0fa016bfd617031a1db2ce200367",
+  "ontologyMetadataSha256": "9be7feb32a8bb5acfbaab93a1b004fed2c6d09177f3fb91e6d6c742ae7b02d27",
+  "sdkTreeSha256": "7b71691d2e65aa0f5a3c8cee38b565c38af1b43fcaff67775deea78a24680bcc",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "cf669832f6dc88b1ab04910cb6cd5aaa65e3f33578b8b2766197ed23415db651"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "85ee0c20771fb64b1746a038d41c4a74fc0a9ac0d1229b83d82aa8d04a5f47ed"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "6459552e558b9eb1ca422ebfca024bc14aa849d9bf31b5d9e816351751544220"
+    },
+    {
+      "path": "sdk/ontology/actions/advanceLearningPhase.ts",
+      "sha256": "fcb0476ca1ce5a68d608d7b4329f15a97304b0bbbef9c3504135d00109d42b36"
+    },
+    {
+      "path": "sdk/ontology/actions/conductPrivacyAssessment.ts",
+      "sha256": "6a914d2561232dafd7549227568b5de0f232335a68c39dc1d304352b045bb96c"
+    },
+    {
+      "path": "sdk/ontology/actions/finalizeSupportPlan.ts",
+      "sha256": "51d4b2808cce5f3212ccf0ee8b60baf70f4cd3b421cc052258f8716f2a1675b2"
+    },
+    {
+      "path": "sdk/ontology/actions/registerLearnerIntake.ts",
+      "sha256": "269b82a49e9ce925f5be8e389847da1ab5cade1ce71efd2227e815c2f514b3ee"
+    },
+    {
+      "path": "sdk/ontology/actions/runDropoutScreening.ts",
+      "sha256": "476b1c63ea86721a5653b0d9c020c45a924cbd550c9001c5c03a4778f8fcdbcf"
+    },
+    {
+      "path": "sdk/ontology/actions/updateGuardianContact.ts",
+      "sha256": "caa21fcf38b877472dc6d2c47ab8c9dd20d2ac4ef4d23d735de31a0a27538452"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "77b8e5c332edaa4ef226ce191d0b2a8d6fd6390f9e5bfe626194a5064a13d335"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "f1b77c398787620cd90c17e9076918103736e7da390f1854cc50ea5a56abf20b"
+    },
+    {
+      "path": "sdk/ontology/objects/DropoutRiskScreening.ts",
+      "sha256": "89a298bb7ed86827d4d85493fb51c697fb330c867856e3ca1cfd70c99d9170cd"
+    },
+    {
+      "path": "sdk/ontology/objects/GuardianContact.ts",
+      "sha256": "ca8e63616eac3af646527b92d7ff1973af8f9e0262dd593dae0764086193afe7"
+    },
+    {
+      "path": "sdk/ontology/objects/LearnerIntake.ts",
+      "sha256": "a5afebb32db7841820405b286299f18519faa137d98d2009d4f7d33fdd63bcc9"
+    },
+    {
+      "path": "sdk/ontology/objects/LearningPhase.ts",
+      "sha256": "d302fd09bd65e39c205ce1ffe094e3a9bd9e532b22691d35cc370432e254a0b1"
+    },
+    {
+      "path": "sdk/ontology/objects/PrivacyAssessment.ts",
+      "sha256": "94f549ee98a2cc93abae0767caf028ce43081883be73928f8b950f6723896f77"
+    },
+    {
+      "path": "sdk/ontology/objects/SupportPlan.ts",
+      "sha256": "e769bb0d14b6c3598a9f5f10f5586223b86271fff0826c48867bc267799046fe"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
