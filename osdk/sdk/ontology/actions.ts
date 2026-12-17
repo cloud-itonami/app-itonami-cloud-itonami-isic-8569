@@ -1,6 +1,3 @@
-export { advanceLearningPhase } from './actions/advanceLearningPhase.js';
-export { conductPrivacyAssessment } from './actions/conductPrivacyAssessment.js';
-export { finalizeSupportPlan } from './actions/finalizeSupportPlan.js';
-export { registerLearnerIntake } from './actions/registerLearnerIntake.js';
-export { runDropoutScreening } from './actions/runDropoutScreening.js';
-export { updateGuardianContact } from './actions/updateGuardianContact.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';

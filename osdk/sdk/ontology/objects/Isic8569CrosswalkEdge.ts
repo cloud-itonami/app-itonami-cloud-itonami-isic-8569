@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { LearnerIntake } from './LearnerIntake.js';
+import type { Isic8569ConceptNode } from './Isic8569ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,38 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace PrivacyAssessment {
+export namespace Isic8569CrosswalkEdge {
   export type PropertyKeys =
-    | 'assessmentDate'
-    | 'consentObtained'
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
-    | 'dataCategories'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'retentionDays'
-    | 'riskLevel'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly learner: $SingleLinkAccessor<LearnerIntake>;
+    readonly sourceConcept: $SingleLinkAccessor<Isic8569ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AssessmentDate'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly assessmentDate: $PropType['timestamp'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ConsentObtained'
+     *   display name: 'ConceptNodeId'
      */
-    readonly consentObtained: $PropType['boolean'] | undefined;
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -56,21 +58,15 @@ export namespace PrivacyAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'DataCategories'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly dataCategories: $PropType['string'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
      *   display name: 'EgressPermitted'
      */
     readonly egressPermitted: $PropType['boolean'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
     /**
      *   property status: active
      *
@@ -86,15 +82,33 @@ export namespace PrivacyAssessment {
     /**
      *   property status: active
      *
-     *   display name: 'RetentionDays'
+     *   display name: 'MappingRelation'
      */
-    readonly retentionDays: $PropType['integer'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RiskLevel'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly riskLevel: $PropType['string'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RepositoryAnchorId'
+     */
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetConceptCode'
+     */
+    readonly targetConceptCode: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetSchemeCode'
+     */
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -110,35 +124,35 @@ export namespace PrivacyAssessment {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<PrivacyAssessment, PrivacyAssessment.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic8569CrosswalkEdge, Isic8569CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof PrivacyAssessment.Props = keyof PrivacyAssessment.Props,
-  > = $Osdk.Instance<PrivacyAssessment, OPTIONS, K>;
+    K extends keyof Isic8569CrosswalkEdge.Props = keyof Isic8569CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic8569CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof PrivacyAssessment.Props = keyof PrivacyAssessment.Props,
+    K extends keyof Isic8569CrosswalkEdge.Props = keyof Isic8569CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface PrivacyAssessment extends $ObjectTypeDefinition {
+export interface Isic8569CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'PrivacyAssessment';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic8569CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: PrivacyAssessment.ObjectSet;
-    props: PrivacyAssessment.Props;
-    linksType: PrivacyAssessment.Links;
-    strictProps: PrivacyAssessment.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'PrivacyAssessment';
-    description: 'Tracks the educational-support/student-data-privacy assessment required before any learner data is processed, ensuring compliance with data-protection obligations.';
-    displayName: 'Student Data Privacy Assessment';
+    objectSet: Isic8569CrosswalkEdge.ObjectSet;
+    props: Isic8569CrosswalkEdge.Props;
+    linksType: Isic8569CrosswalkEdge.Links;
+    strictProps: Isic8569CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic8569CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-8569 concepts to external registries.';
+    displayName: 'ISIC-8569 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,30 +160,30 @@ export interface PrivacyAssessment extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      learner: $ObjectMetadata.Link<LearnerIntake, false>;
+      sourceConcept: $ObjectMetadata.Link<Isic8569ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AssessmentDate'
+       *   display name: 'CanonicalTargetId'
        */
-      assessmentDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ConsentObtained'
+       *   display name: 'ConceptNodeId'
        */
-      consentObtained: $PropertyDef<'boolean', 'nullable', 'single'>;
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -179,21 +193,15 @@ export interface PrivacyAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'DataCategories'
+       *   display name: 'CrosswalkEdgeId'
        */
-      dataCategories: $PropertyDef<'string', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
        *   display name: 'EgressPermitted'
        */
       egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -209,15 +217,33 @@ export interface PrivacyAssessment extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'RetentionDays'
+       *   display name: 'MappingRelation'
        */
-      retentionDays: $PropertyDef<'integer', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RiskLevel'
+       *   display name: 'OntologyVerificationState'
        */
-      riskLevel: $PropertyDef<'string', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RepositoryAnchorId'
+       */
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetConceptCode'
+       */
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetSchemeCode'
+       */
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -231,21 +257,21 @@ export interface PrivacyAssessment extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.PrivacyAssessment';
+    rid: 'ri.Isic8569CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const PrivacyAssessment = {
+export const Isic8569CrosswalkEdge = {
   type: 'object',
-  apiName: 'PrivacyAssessment',
+  apiName: 'Isic8569CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.PrivacyAssessment',
+    rid: 'ri.Isic8569CrosswalkEdge',
   },
-} satisfies PrivacyAssessment & { internalDoNotUseMetadata: { rid: string } } as PrivacyAssessment;
+} satisfies Isic8569CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic8569CrosswalkEdge;
